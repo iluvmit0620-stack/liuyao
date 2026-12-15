@@ -19,3 +19,4 @@ const result=await res.json();const analysis=result.candidates?.[0]?.content?.pa
 return analysis?reply({analysis}):reply({error:"AI 未回傳解析"},502);
 }catch{return reply({error:"解析服務暫時無法使用"},500)}
 }};
+// Production deployment trigger
